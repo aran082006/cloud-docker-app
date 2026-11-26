@@ -30,8 +30,8 @@ The app is not running directly on my computer but inside a container, which wor
 
 Running locally:
 
-![Running locally](screenshots/running-locally.png)
+![Running locally](running-locally.png)
 
 Running on AWS:
 
-![Running on AWS](screenshots/running-on-aws.png)
+![Running on AWS](running-on-aws.png)
